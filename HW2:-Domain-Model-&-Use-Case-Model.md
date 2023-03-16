@@ -109,7 +109,7 @@ EXPANDED USE CASE (MAIN SUCCESS SCENARIO)
 Use Case Diagram
 ----------------
 
-![Use Case Model_updated drawio](https://user-images.githubusercontent.com/41428751/225510674-26edd04b-ebfb-4b79-aa58-4af52f3abade.png)
+![Use Case Model_updated drawio](https://user-images.githubusercontent.com/41428751/225511703-1879cf1d-ff04-4025-b715-4b2b14d9a6c5.png)
 
 
 Functional Requirement and Usecase Traceability Matrix
