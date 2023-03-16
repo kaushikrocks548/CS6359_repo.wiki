@@ -82,6 +82,7 @@ ABSTRACT USE CASES
 | UC3 | Create a Dispute |
 | UC4 | Get the Invoice |
 | UC5 | Include Contract |
+| UC6 | Edit Rent a Car Reservation |
 
 HIGH-LEVEL USE CASES
 ---------------------
@@ -93,23 +94,23 @@ HIGH-LEVEL USE CASES
 | UC3 | TUCBW: This use case begins when the customer clicks on the "Raise a Dispute" button <br/> TUCEW: This use case ends when the customer gets a message saying that the dispute has been sent to the company |
 | UC4 | TUCBW: This use case begins when the customer clicks on the button "Show the Invoice" button <br/> TUCEW: This use case ends when the customer is able to see the invoice and the costs |
 | UC5 | TUCBW: This use case begins when the customer clicks on the '+' sign to add a contract. <br/> TUCEW: This use case ends when the customer gets the invoice of the contract being added |
-
+| UC6 | TUCBW: This use case begins when the customer clicks on the "Modify Booking" button <br/> TUCEW: This use case ends when the customer is able to see the modified booking details reflected in his booking.
 EXPANDED USE CASE (MAIN SUCCESS SCENARIO)
 -----------------------------------------
 
-**UC3**: Create a Dispute <br/>
+**UC6**: Edit Rent a Car Reservation <br/>
 *Precondition*: The customer should have booked a car and is able to see the invoice generated for that particular booking
 
 | Actor: Customer | Car Rental System |
 |-----------------|-------------------|
-| 1. TUCBW: This use case begins when the customer clicks on the "Raise a Dispute" button | 2. The system gets the request and pops up the window to create the dispute |
-| 3. The customer fills out the different fields for the dispute and clicks on submit | 4. The system receives the request and creates a new dispute and stores the information |
-| 5. The customer gets a message saying that the dispute has been sent to the company | |
+| 1. TUCBW: This use case begins when the customer clicks on the "Modify Booking" button | 2. The system gets the request and pops up the window to modify the details of the booking |
+| 3. The customer fills out the different fields to change and clicks on submit | 4. The system receives the request and modifies the booking and stores the information |
+| 5. TUCEW: This use case ends when the customer is able to see the modified booking details reflected in his booking. | |
 
 Use Case Diagram
 ----------------
 
-![Use Case Model_updated drawio](https://user-images.githubusercontent.com/41428751/225511703-1879cf1d-ff04-4025-b715-4b2b14d9a6c5.png)
+![Use Case Model Updated](https://user-images.githubusercontent.com/41428751/225514243-8dd3b561-b7d6-4bd8-8f8f-0ae52a25489b.jpg)
 
 
 Functional Requirement and Usecase Traceability Matrix
@@ -117,15 +118,15 @@ Functional Requirement and Usecase Traceability Matrix
 
 **Traceability Matrix**
 
-| Requirement ID | Requirement Priority | UC1 | UC2 | UC3 | UC4 | UC5 |
-|----------------|----------------------|-----|-----|-----|-----|-----|
-| FR1 | 2 | N | Y | N | N | N |
-| FR2 | 5 | N | N | N | N | N |
-| FR3 | 6 | N | N | N | Y | N |
-| FR4 | 7 | N | N | N | N | Y |
-| FR5 | 1 | Y | N | N | N | N |
-| FR6 | 9 | N | N | Y | N | N |
-| FR7 | 10 | N | N | N | N | N |
-| FR8 | 3 | N | N | N | N | N |
-| FR9 | 4 | N | N | N | N | N |
-| FR10 | 8 | N | N | N | N | N |
+| Requirement ID | Requirement Priority | UC1 | UC2 | UC3 | UC4 | UC5 | UC6 |
+|----------------|----------------------|-----|-----|-----|-----|-----|-----|
+| FR1 | 2 | N | Y | N | N | N | N |
+| FR2 | 5 | N | N | N | N | N | N |
+| FR3 | 6 | N | N | N | Y | N | N |
+| FR4 | 7 | N | N | N | N | Y | N |
+| FR5 | 1 | Y | N | N | N | N | N |
+| FR6 | 9 | N | N | Y | N | N | N |
+| FR7 | 10 | N | N | N | N | N | N |
+| FR8 | 3 | N | N | N | N | N | Y |
+| FR9 | 4 | N | N | N | N | N | N |
+| FR10 | 8 | N | N | N | N | N | N |
