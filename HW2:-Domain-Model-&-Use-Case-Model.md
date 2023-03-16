@@ -131,3 +131,4 @@ Functional Requirement and Usecase Traceability Matrix
 | FR8 | 3 | N | N | N | N | N | Y |
 | FR9 | 4 | N | N | N | N | N | N |
 | FR10 | 8 | N | N | N | N | N | N |
+| | Use Case Score | 1 | 2 | 9 | 6 | 7 | 3 |
