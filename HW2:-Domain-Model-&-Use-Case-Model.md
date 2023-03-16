@@ -94,7 +94,8 @@ HIGH-LEVEL USE CASES
 | UC3 | TUCBW: This use case begins when the customer clicks on the "Raise a Dispute" button <br/> TUCEW: This use case ends when the customer gets a message saying that the dispute has been sent to the company |
 | UC4 | TUCBW: This use case begins when the customer clicks on the button "Show the Invoice" button <br/> TUCEW: This use case ends when the customer is able to see the invoice and the costs |
 | UC5 | TUCBW: This use case begins when the customer clicks on the '+' sign to add a contract. <br/> TUCEW: This use case ends when the customer gets the invoice of the contract being added |
-| UC6 | TUCBW: This use case begins when the customer clicks on the "Modify Booking" button <br/> TUCEW: This use case ends when the customer is able to see the modified booking details reflected in his booking.
+| UC6 | TUCBW: This use case begins when the customer clicks on the "Modify Booking" button <br/> TUCEW: This use case ends when the customer is able to see the modified booking details reflected in his booking. |
+
 EXPANDED USE CASE (MAIN SUCCESS SCENARIO)
 -----------------------------------------
 
